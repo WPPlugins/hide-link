@@ -2,7 +2,7 @@
 Contributors: giuse
 Tags: hidden link, hide link, no bot
 Requires at least: 6.2
-Tested up to: 7.2
+Tested up to: 6.5
 Stable tag: 0.0.3
 Requires PHP: 7.2
 License: GPLv2 or later
@@ -20,7 +20,7 @@ After successful activation every time you add #hide-this-link to a link, the pl
 
 For example, for an URL as https://sample-link.com you should write https://sample-link.com#hide-this-link. Then you will still be able to click on the link, but robots will not see it because Hide Link will replace the link tag with a span and make it clickable with a line of JavaScript.
 
-With the <a href="https://shop.josemortellaro.com/downloads/hide-link-pro/">PRO version</a> the links can be hidden also by CSS class, and you have also the options to hide all the links of the navigation.
+WItht the PRO version the links can be hidden also by CSS class, and you have also the options to hide all the links of the navigation.
 
 
 == Changelog ==
